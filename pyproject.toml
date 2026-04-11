@@ -162,6 +162,6 @@ dev = [
     "pytest-xdist>=3.6.1",
     "pytest-mock>=3.14.0",
     "pytest-cov>=6.0.0",
-    "poethepoet>=0.30.0",
+    "poethepoet>=0.44.0",
     "pre-commit>=4.0.0",
 ]
